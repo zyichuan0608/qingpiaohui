@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+:root {
+  --paper-bg: #F2EFE8;
+  --ledger-surface: #FCFBF8;
+  --ledger-sub: #F7F4EC;
+  --rule-hairline: #DFD9CC;
+  --rule-mid: #C8C0B0;
+  --rule-ink: #1A1917;
+  --ink-primary: #1A1917;
+  --ink-secondary: #57534E;
+  --ink-muted: #8A8378;
+  --seal-red: #B8332A;
+  --seal-red-bg: #FDF4F3;
+  --ink-teal: #1E4D45;
+  --ink-teal-soft: #EDF4F2;
+}
+
+@layer base {
+  body {
+    font-family: "Microsoft YaHei", "PingFang SC", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background-color: var(--paper-bg);
+    color: var(--ink-primary);
+  }
+
+  ::selection {
+    background-color: #D4E5E1;
+    color: var(--ink-primary);
+  }
+
+  button:focus-visible,
+  input:focus-visible,
+  select:focus-visible {
+    outline: 2px solid var(--ink-teal);
+    outline-offset: 2px;
+  }
+}
+
+.font-editorial {
+  font-family: "Source Han Serif SC", "Noto Serif SC", "Songti SC", "STSong", "Microsoft YaHei", serif;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.drafting-surface {
+  background-color: #EAE5D9;
+  background-image: radial-gradient(#C7BFB0 1px, transparent 1px);
+  background-size: 16px 16px;
+}
+
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--paper-bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #CCC4B4;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #A99F8D;
+}

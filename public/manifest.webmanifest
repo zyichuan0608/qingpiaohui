@@ -1,0 +1,10 @@
+{
+  "name": "轻票汇 · 本地离线报销整理助手",
+  "short_name": "轻票汇",
+  "description": "100% 本地离线运行的电子发票查重、滴滴行程单配对、A4拼版打印与报销汇总Excel生成助手",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#F8FAFC",
+  "theme_color": "#0F766E",
+  "icons": []
+}
