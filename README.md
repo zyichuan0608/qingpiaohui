@@ -18,7 +18,7 @@
 
 ## 快速上手（无需编程环境）
 
-1. 前往本仓库右侧 **[Releases](https://github.com/zyichuan0608/qingpiaohui/releases)** 下载最新版 **`轻票汇_V1.1_全能识图开源版.zip`**。
+1. 前往本仓库右侧 **[Releases](https://github.com/zyichuan0608/qingpiaohui/releases)** 下载最新版 **`qingpiaohui-v1.1.0-win-mac-offline.zip`**（完整离线包）。
 2. **完整解压**压缩包到本地文件夹（不要直接在压缩包预览窗内双击）。
 3. **Windows**：直接双击 **`轻票汇.exe`**（若公司电脑策略拦截 `.exe`，可双击 `双击打开轻票汇_备用.bat`）。
 4. **macOS**：双击 **`双击打开轻票汇_Mac.command`**（需系统自带或已安装 Python 3；本地离线图片 OCR 当前主要适配 Windows 10/11）。
