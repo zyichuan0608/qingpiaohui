@@ -18,11 +18,11 @@
 
 ## 快速上手（无需编程环境）
 
-1. 前往本仓库右侧 **[Releases](https://github.com/zyichuan0608/qingpiaohui/releases)**，点开最新版本（`v1.1.0`）页面最底部的 **Assets**，下载完整离线压缩包 **`qingpiaohui-v1.1.0-win-mac-offline.zip`**。
-2. **完整解压**压缩包到本地文件夹（不要直接在压缩包预览窗内双击）。
-3. **Windows**：直接双击 **`轻票汇.exe`**（若首次遇到系统 SmartScreen 蓝屏安全提醒，点击「更多信息 → 仍要运行」；若公司电脑策略拦截 `.exe`，可直接双击透明脚本 `双击打开轻票汇_备用.bat`）。
-4. **macOS**：双击 **`双击打开轻票汇_Mac.command`**（需系统自带或已安装 Python 3；本地离线图片 OCR 当前主要适配 Windows 10/11）。
-5. **国内网络访问提示**：若当前网络访问 GitHub Releases 较慢，可通过下方反馈邮箱获取说明（邮件标题带「轻票汇」），或关注作者小红书主页置顶说明。
+1. **国内高速下载（Gitee 码云镜像，推荐国内用户）**：前往 **[Gitee Releases](https://gitee.com/zyichuan/qingpiaohui/releases/tag/v1.1.0)** 直接下载 **`qingpiaohui-v1.1.0-win-mac-offline.zip`**。
+2. **GitHub 官方发行版**：前往本仓库右侧 **[Releases](https://github.com/zyichuan0608/qingpiaohui/releases)**，点开最新版本（`v1.1.0`）页面最底部的 **Assets** 下载完整离线压缩包 **`qingpiaohui-v1.1.0-win-mac-offline.zip`**。
+3. **完整解压**压缩包到本地文件夹（不要直接在压缩包预览窗内双击）。
+4. **Windows**：直接双击 **`轻票汇.exe`**（若首次遇到系统 SmartScreen 蓝屏安全提醒，点击「更多信息 → 仍要运行」；若公司电脑策略拦截 `.exe`，可直接双击透明脚本 `双击打开轻票汇_备用.bat`）。
+5. **macOS**：双击 **`双击打开轻票汇_Mac.command`**（需系统自带或已安装 Python 3；本地离线图片 OCR 当前主要适配 Windows 10/11）。
 
 ---
 
